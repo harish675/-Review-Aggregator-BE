@@ -1,0 +1,2 @@
+# FastAPI Review Aggregator Application
+
